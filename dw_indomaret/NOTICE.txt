@@ -1,0 +1,13 @@
+SUMBER DATA DAN LISENSI
+=======================
+Dataset : Dataset_indomaret_sales.csv (4.000 transaksi, 1-6 Oktober 2024)
+Lisensi : Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Pembuat : (Firman Hermawan)
+Sumber  : (https://www.kaggle.com/datasets/firmanhermawan/data-sales-simulasi-indomaret)
+
+Perubahan yang dilakukan pada data:
+- Dimuat ke tabel staging apa adanya.
+- Nilai 'error' pada Unit_Price diganti harga standar produk.
+- Nilai 'N/A' pada Units_Sold dan nilai kosong pada Total_Revenue dihitung ulang.
+- 7 baris yang tidak bisa dipulihkan ditolak.
+- Data dibentuk menjadi star schema (fakta + dimensi).
